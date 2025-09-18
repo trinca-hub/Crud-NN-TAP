@@ -1,77 +1,97 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Aluno\\Desktop\\CrudNN\\",
+  "WorkspaceRootPath": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\vendas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\views\\vendas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\views\\vendas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\views\\vendas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\infrastructure\\invariantdecimalmodelbinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\infrastructure\\invariantdecimalmodelbinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\views\\vendas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\controllers\\vendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\controllers\\vendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\viewmodels\\vendaformvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\viewmodels\\vendaformvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\viewmodels\\vendaitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\viewmodels\\vendaitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\models\\vendaproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\vendaproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\infrastructure\\invariantdecimalmodelbinderprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\infrastructure\\invariantdecimalmodelbinderprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\models\\venda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\venda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\desktop\\crudnn\\crudnn\\migrations\\20250902164730_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\vendas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\vendas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\vendas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\views\\vendas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\views\\vendas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\controllers\\vendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\controllers\\vendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\viewmodels\\vendaformvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\viewmodels\\vendaformvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\viewmodels\\vendaitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\viewmodels\\vendaitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\models\\vendaproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\vendaproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\models\\venda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\venda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|c:\\users\\aluno\\documents\\crud-nn-tap\\crudnn\\crudnn\\migrations\\20250902164730_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A288D67-6A48-4052-9B29-8558BE5887CB}|CrudNN\\CrudNN.csproj|solutionrelative:crudnn\\migrations\\20250902164730_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -87,10 +107,75 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Details.cshtml",
+              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Details.cshtml",
+              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Details.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:27:41.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "CrudNN\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "CrudNN\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAwwPgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T18:44:00.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CrudNN\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CrudNN\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T18:35:03.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvariantDecimalModelBinderProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Infrastructure\\InvariantDecimalModelBinderProvider.cs",
+              "RelativeDocumentMoniker": "CrudNN\\Infrastructure\\InvariantDecimalModelBinderProvider.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Infrastructure\\InvariantDecimalModelBinderProvider.cs",
+              "RelativeToolTip": "CrudNN\\Infrastructure\\InvariantDecimalModelBinderProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:08:27.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvariantDecimalModelBinder.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Infrastructure\\InvariantDecimalModelBinder.cs",
+              "RelativeDocumentMoniker": "CrudNN\\Infrastructure\\InvariantDecimalModelBinder.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Infrastructure\\InvariantDecimalModelBinder.cs",
+              "RelativeToolTip": "CrudNN\\Infrastructure\\InvariantDecimalModelBinder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:07:50.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "CrudNN\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\_ViewImports.cshtml",
               "RelativeToolTip": "CrudNN\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -99,63 +184,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Delete.cshtml",
-              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Delete.cshtml",
-              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T18:11:45.009Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Edit.cshtml",
-              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Edit.cshtml",
-              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T18:09:55.277Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Index.cshtml",
-              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Index.cshtml",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Index.cshtml",
-              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T18:09:29.399Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Create.cshtml",
               "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Create.cshtml",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Views\\Vendas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Create.cshtml",
               "RelativeToolTip": "CrudNN\\Views\\Vendas\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-11T18:09:03.314Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T18:09:03.314Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "VendasController.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Controllers\\VendasController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Controllers\\VendasController.cs",
               "RelativeDocumentMoniker": "CrudNN\\Controllers\\VendasController.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Controllers\\VendasController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Controllers\\VendasController.cs",
               "RelativeToolTip": "CrudNN\\Controllers\\VendasController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -163,11 +208,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 14,
               "Title": "VendaFormVM.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\ViewModels\\VendaFormVM.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\ViewModels\\VendaFormVM.cs",
               "RelativeDocumentMoniker": "CrudNN\\ViewModels\\VendaFormVM.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\ViewModels\\VendaFormVM.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\ViewModels\\VendaFormVM.cs",
               "RelativeToolTip": "CrudNN\\ViewModels\\VendaFormVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -175,11 +220,36 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Program.cs",
+              "RelativeDocumentMoniker": "CrudNN\\Program.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Program.cs",
+              "RelativeToolTip": "CrudNN\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T16:22:39.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Index.cshtml",
+              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T18:09:29.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "VendaItemVM.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\ViewModels\\VendaItemVM.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\ViewModels\\VendaItemVM.cs",
               "RelativeDocumentMoniker": "CrudNN\\ViewModels\\VendaItemVM.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\ViewModels\\VendaItemVM.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\ViewModels\\VendaItemVM.cs",
               "RelativeToolTip": "CrudNN\\ViewModels\\VendaItemVM.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwAIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -187,11 +257,61 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CrudNN\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CrudNN\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T16:37:49.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudNN\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\appsettings.json",
+              "RelativeToolTip": "CrudNN\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T16:21:09.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Edit.cshtml",
+              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T18:09:55.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudNN\\Views\\Vendas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Views\\Vendas\\Delete.cshtml",
+              "RelativeToolTip": "CrudNN\\Views\\Vendas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T18:11:45.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "ProdutosController.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Controllers\\ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Controllers\\ProdutosController.cs",
               "RelativeDocumentMoniker": "CrudNN\\Controllers\\ProdutosController.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Controllers\\ProdutosController.cs",
               "RelativeToolTip": "CrudNN\\Controllers\\ProdutosController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -199,11 +319,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 17,
               "Title": "ClientesController.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Controllers\\ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Controllers\\ClientesController.cs",
               "RelativeDocumentMoniker": "CrudNN\\Controllers\\ClientesController.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Controllers\\ClientesController.cs",
               "RelativeToolTip": "CrudNN\\Controllers\\ClientesController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -211,11 +331,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 22,
               "Title": "20250902164730_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Migrations\\20250902164730_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Migrations\\20250902164730_InitialCreate.cs",
               "RelativeDocumentMoniker": "CrudNN\\Migrations\\20250902164730_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Migrations\\20250902164730_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Migrations\\20250902164730_InitialCreate.cs",
               "RelativeToolTip": "CrudNN\\Migrations\\20250902164730_InitialCreate.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -223,11 +343,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "VendaProduto.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\VendaProduto.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\VendaProduto.cs",
               "RelativeDocumentMoniker": "CrudNN\\Models\\VendaProduto.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\VendaProduto.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\VendaProduto.cs",
               "RelativeToolTip": "CrudNN\\Models\\VendaProduto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -235,11 +355,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "Venda.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\Venda.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\Venda.cs",
               "RelativeDocumentMoniker": "CrudNN\\Models\\Venda.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\Venda.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\Venda.cs",
               "RelativeToolTip": "CrudNN\\Models\\Venda.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAgwAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -247,11 +367,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "Produto.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\Produto.cs",
               "RelativeDocumentMoniker": "CrudNN\\Models\\Produto.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\Produto.cs",
               "RelativeToolTip": "CrudNN\\Models\\Produto.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAA1wAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -259,51 +379,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "Cliente.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\Cliente.cs",
               "RelativeDocumentMoniker": "CrudNN\\Models\\Cliente.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\Models\\Cliente.cs",
               "RelativeToolTip": "CrudNN\\Models\\Cliente.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-02T16:24:15.004Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Program.cs",
-              "RelativeDocumentMoniker": "CrudNN\\Program.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Program.cs",
-              "RelativeToolTip": "CrudNN\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T16:22:39.935Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\appsettings.json",
-              "RelativeDocumentMoniker": "CrudNN\\appsettings.json",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\appsettings.json",
-              "RelativeToolTip": "CrudNN\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-02T16:21:09.925Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "CrudNN\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "CrudNN\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T16:37:49.949Z"
             }
           ]
         }

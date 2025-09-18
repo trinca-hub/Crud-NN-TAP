@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\CrudNN.csproj": {}
+    "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\CrudNN.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\CrudNN.csproj": {
+    "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\CrudNN.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\CrudNN.csproj",
+        "projectUniqueName": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\CrudNN.csproj",
         "projectName": "CrudNN",
-        "projectPath": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\CrudNN.csproj",
+        "projectPath": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\CrudNN.csproj",
         "packagesPath": "C:\\Users\\Aluno\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Aluno\\Desktop\\CrudNN\\CrudNN\\obj\\",
+        "outputPath": "C:\\Users\\Aluno\\Documents\\Crud-NN-TAP\\CrudNN\\CrudNN\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

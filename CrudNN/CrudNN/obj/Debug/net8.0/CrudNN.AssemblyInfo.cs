@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrudNN")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c0ce2b25eec7a096197e4dd1af566d011f80b0c")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrudNN")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrudNN")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
